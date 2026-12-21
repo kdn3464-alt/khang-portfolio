@@ -1,0 +1,95 @@
+/* AI assistance: ChatGPT drafted the shared CSS, grid/flex layout, colors and responsive breakpoint. Review and customize these rules. */
+/* DM Sans by Colophon Foundry, SIL OFL 1.1; served via Fontsource/jsDelivr. */
+@font-face {
+  font-family: 'DM Sans';
+  src: url('https://cdn.jsdelivr.net/fontsource/fonts/dm-sans@5.3.1/latin-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'DM Sans';
+  src: url('https://cdn.jsdelivr.net/fontsource/fonts/dm-sans@5.3.1/latin-700-normal.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: #f8f5ed; color: #243b36; font-family: 'DM Sans', Arial, sans-serif; font-size: 16px; line-height: 1.65; }
+.wrap { width: 90%; max-width: 1160px; margin: 0 auto; }
+h1, h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: normal; line-height: 1.05; margin: 0 0 22px; letter-spacing: -.035em; }
+h1 { font-size: clamp(48px, 7vw, 91px); }
+h1 em { color: #9b5033; font-weight: normal; }
+h2 { font-size: clamp(33px, 4.3vw, 50px); }
+h3 { font-size: 22px; line-height: 1.3; margin: 0 0 12px; }
+p { font-size: 16px; margin: 0 0 16px; }
+.lead { font-size: 20px; line-height: 1.55; max-width: 600px; }
+.small { font-size: 14px; color: #52625c; }
+.eyebrow { color: #52625c; font-size: 12px; font-weight: 700; letter-spacing: .12em; line-height: 1.5; margin-bottom: 17px; }
+.dot { display: inline-block; width: 9px; height: 9px; background: #9b5033; border-radius: 50%; margin-right: 7px; }
+a:link { color: #31594d; }
+a:visited { color: #714b63; }
+a:hover { color: #9b5033; text-decoration-thickness: 2px; }
+a:active { color: #242e46; }
+a:focus-visible, button:focus-visible, audio:focus-visible { outline: 3px solid #9b5033; outline-offset: 4px; }
+img { display: block; width: 100%; height: auto; }
+figure { margin: 0; }
+.skip { position: absolute; top: -80px; left: 10px; z-index: 10; padding: 10px 18px; background: #fff; }
+.skip:focus { top: 10px; }
+.site-header { border-bottom: 1px solid #cdd1c5; }
+.header-inner, .footer-inner { display: flex; flex-direction: column; gap: 16px; padding: 20px 0; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 700; }
+.brand:link, .brand:visited { color: #243b36; }
+.brand-mark { display: grid; place-items: center; width: 38px; height: 38px; background: #243b36; color: #f8f5ed; border-radius: 50%; font-family: Georgia, serif; font-size: 24px; line-height: 1; position: relative; }
+.brand-mark span { position: absolute; right: 8px; bottom: 6px; color: #e5b28d; font-size: 22px; }
+nav { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+nav a { text-decoration: none; padding: 3px 0; font-size: 15px; }
+nav a[aria-current='page'] { font-weight: 700; border-bottom: 2px solid #9b5033; }
+.two-col, .three-col { display: grid; grid-template-columns: 1fr; gap: 22px; }
+.hero { padding: 52px 0 45px; align-items: center; }
+.hero-copy { max-width: 580px; }
+.hero-art img { border-radius: 5px; }
+.hero-art figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; padding-top: 10px; color: #52625c; font-size: 11px; letter-spacing: .06em; }
+.actions { display: flex; flex-wrap: wrap; gap: 15px 22px; align-items: center; margin-top: 27px; }
+.button:link, .button:visited { display: inline-block; padding: 13px 20px; border-radius: 3px; background: #243b36; color: #fff; text-decoration: none; font-weight: 700; }
+.button:hover { background: #3a5c52; color: #fff; }
+.button:active { background: #17283a; color: #fff; }
+.plain-link { font-weight: 700; text-underline-offset: 4px; }
+.section-block { border-top: 1px solid #cdd1c5; padding: 36px 0 40px; }
+.section-title { margin-bottom: 25px; }
+.section-title h2 { margin-bottom: 10px; }
+.mini-card, .school-card, .audio-card, .note-card { background: #eeefe5; border: 1px solid #d3d8ca; padding: 25px; border-radius: 5px; }
+.mini-card p:last-child, .school-card p:last-child, .audio-card p:last-child { margin-bottom: 0; }
+.number { display: block; color: #9b5033; font-family: Georgia, serif; font-size: 28px; margin-bottom: 16px; }
+.listening { align-items: center; }
+.audio-card { background: #e5ecdf; }
+audio { width: 100%; max-width: 420px; display: block; margin: 12px 0; }
+.degree { font-size: 19px; font-weight: 700; }
+.gpa { font-family: Georgia, serif; font-size: 54px; line-height: 1.15; color: #31594d; }
+.gpa span { font-family: 'DM Sans', Arial, sans-serif; font-size: 15px; }
+.course-list { list-style: none; margin: 0; padding: 0; }
+.course-list li { padding: 9px 0; border-bottom: 1px solid #cdd1c5; }
+.course-list li:last-child { border-bottom: 0; }
+.note-card { background: #243b36; color: #f8f5ed; border: 0; padding: 32px; }
+.note-card .eyebrow { color: #d4e3d7; }
+.note-card .quote { font-family: Georgia, serif; font-size: clamp(27px, 4vw, 41px); line-height: 1.24; }
+.filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter { font: inherit; font-size: 14px; font-weight: 700; border: 1px solid #7f9589; background: transparent; color: #243b36; border-radius: 4px; padding: 8px 15px; cursor: pointer; }
+.filter:hover { background: #e0e8dd; }
+.filter.active { background: #243b36; color: white; border-color: #243b36; }
+.project-card { border: 1px solid #d3d8ca; border-radius: 5px; background: #fffcf5; overflow: hidden; }
+.project-text { padding: 22px; }
+.project-text .eyebrow { font-size: 11px; }
+.project-card[hidden] { display: none; }
+.site-footer { border-top: 1px solid #cdd1c5; margin-top: 15px; }
+.site-footer p { font-size: 14px; margin: 0; }
+/* Mobile-first: a single column; desktop: two- and three-column layouts. */
+@media (min-width: 760px) {
+  .header-inner, .footer-inner { flex-direction: row; align-items: center; justify-content: space-between; }
+  nav { flex-direction: row; align-items: center; gap: 26px; }
+  .two-col { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 35px; }
+  .three-col { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .hero { padding: 75px 0 65px; gap: 54px; }
+  .section-block { padding: 45px 0 53px; }
+  .inner-hero { padding: 65px 0; }
+}
